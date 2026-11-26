@@ -1,0 +1,124 @@
+====== URNA ORIGINAL ===== 
+Voto: Candidato1, Sexo: F, Idade: 30
+Voto: Candidato2, Sexo: F, Idade: 41
+Voto: Candidato1, Sexo: M, Idade: 25
+Voto: Candidato1, Sexo: M, Idade: 39
+Voto: Candidato2, Sexo: M, Idade: 18
+Voto: B, Sexo: F, Idade: 60
+Voto: N, Sexo: F, Idade: 18
+Voto: Candidato2, Sexo: F, Idade: 29
+Voto: N, Sexo: M, Idade: 72
+Voto: Candidato1, Sexo: M, Idade: 60
+Voto: Candidato1, Sexo: F, Idade: 22
+Voto: Candidato1, Sexo: F, Idade: 50
+Voto: Candidato1, Sexo: M, Idade: 19
+Voto: Candidato1, Sexo: M, Idade: 55
+Voto: N, Sexo: F, Idade: 39
+Voto: Candidato1, Sexo: M, Idade: 39
+Voto: B, Sexo: F, Idade: 25
+Voto: Candidato2, Sexo: F, Idade: 40
+Voto: N, Sexo: M, Idade: 22
+Voto: Candidato1, Sexo: M, Idade: 45
+Voto: Candidato2, Sexo: M, Idade: 19
+Voto: N, Sexo: M, Idade: 30
+Voto: Candidato2, Sexo: M, Idade: 72
+Voto: Candidato2, Sexo: M, Idade: 18
+Voto: Candidato2, Sexo: F, Idade: 41
+Voto: Candidato2, Sexo: F, Idade: 35
+Voto: Candidato1, Sexo: F, Idade: 45
+Voto: Candidato1, Sexo: M, Idade: 29
+Voto: B, Sexo: M, Idade: 45
+Voto: B, Sexo: F, Idade: 67
+Voto: Candidato2, Sexo: M, Idade: 50
+Voto: B, Sexo: F, Idade: 60
+Voto: Candidato2, Sexo: F, Idade: 19
+Voto: Candidato2, Sexo: M, Idade: 41
+Voto: N, Sexo: M, Idade: 22
+Voto: B, Sexo: M, Idade: 41
+Voto: Candidato1, Sexo: F, Idade: 39
+Voto: Candidato2, Sexo: F, Idade: 29
+Voto: Candidato2, Sexo: M, Idade: 72
+Voto: Candidato1, Sexo: F, Idade: 25
+Voto: Candidato1, Sexo: M, Idade: 39
+Voto: B, Sexo: M, Idade: 22
+Total de Votos: 42 | Candidato1: 15 | Candidato2: 14 | Brancos: 7 | Nulos: 6
+Percentuais validos: Candidato1 51.72% | Candidato2 48.28%
+
+====== URNA REORGANIZADA ===== 
+Voto: Candidato1, Sexo: F, Idade: 30
+Voto: Candidato1, Sexo: M, Idade: 25
+Voto: Candidato1, Sexo: M, Idade: 39
+Voto: Candidato1, Sexo: M, Idade: 60
+Voto: Candidato1, Sexo: F, Idade: 22
+Voto: Candidato1, Sexo: F, Idade: 50
+Voto: Candidato1, Sexo: M, Idade: 19
+Voto: Candidato1, Sexo: M, Idade: 55
+Voto: Candidato1, Sexo: M, Idade: 39
+Voto: Candidato1, Sexo: M, Idade: 45
+Voto: Candidato1, Sexo: F, Idade: 45
+Voto: Candidato1, Sexo: M, Idade: 29
+Voto: Candidato1, Sexo: F, Idade: 39
+Voto: Candidato1, Sexo: F, Idade: 25
+Voto: Candidato1, Sexo: M, Idade: 39
+Voto: Candidato2, Sexo: F, Idade: 41
+Voto: Candidato2, Sexo: M, Idade: 18
+Voto: Candidato2, Sexo: F, Idade: 29
+Voto: Candidato2, Sexo: F, Idade: 40
+Voto: Candidato2, Sexo: M, Idade: 19
+Voto: Candidato2, Sexo: M, Idade: 72
+Voto: Candidato2, Sexo: M, Idade: 18
+Voto: Candidato2, Sexo: F, Idade: 41
+Voto: Candidato2, Sexo: F, Idade: 35
+Voto: Candidato2, Sexo: M, Idade: 50
+Voto: Candidato2, Sexo: F, Idade: 19
+Voto: Candidato2, Sexo: M, Idade: 41
+Voto: Candidato2, Sexo: F, Idade: 29
+Voto: Candidato2, Sexo: M, Idade: 72
+Voto: B, Sexo: F, Idade: 60
+Voto: N, Sexo: F, Idade: 18
+Voto: N, Sexo: M, Idade: 72
+Voto: N, Sexo: F, Idade: 39
+Voto: B, Sexo: F, Idade: 25
+Voto: N, Sexo: M, Idade: 22
+Voto: N, Sexo: M, Idade: 30
+Voto: B, Sexo: M, Idade: 45
+Voto: B, Sexo: F, Idade: 67
+Voto: B, Sexo: F, Idade: 60
+Voto: N, Sexo: M, Idade: 22
+Voto: B, Sexo: M, Idade: 41
+Voto: B, Sexo: M, Idade: 22
+Total de Votos: 42 | Candidato1: 15 | Candidato2: 14 | Brancos: 7 | Nulos: 6
+Percentuais validos: Candidato1 51.72% | Candidato2 48.28%
+
+====== URNA SEM BRANCOS E NULOS ===== 
+Voto: Candidato1, Sexo: F, Idade: 30
+Voto: Candidato1, Sexo: M, Idade: 25
+Voto: Candidato1, Sexo: M, Idade: 39
+Voto: Candidato1, Sexo: M, Idade: 60
+Voto: Candidato1, Sexo: F, Idade: 22
+Voto: Candidato1, Sexo: F, Idade: 50
+Voto: Candidato1, Sexo: M, Idade: 19
+Voto: Candidato1, Sexo: M, Idade: 55
+Voto: Candidato1, Sexo: M, Idade: 39
+Voto: Candidato1, Sexo: M, Idade: 45
+Voto: Candidato1, Sexo: F, Idade: 45
+Voto: Candidato1, Sexo: M, Idade: 29
+Voto: Candidato1, Sexo: F, Idade: 39
+Voto: Candidato1, Sexo: F, Idade: 25
+Voto: Candidato1, Sexo: M, Idade: 39
+Voto: Candidato2, Sexo: F, Idade: 41
+Voto: Candidato2, Sexo: M, Idade: 18
+Voto: Candidato2, Sexo: F, Idade: 29
+Voto: Candidato2, Sexo: F, Idade: 40
+Voto: Candidato2, Sexo: M, Idade: 19
+Voto: Candidato2, Sexo: M, Idade: 72
+Voto: Candidato2, Sexo: M, Idade: 18
+Voto: Candidato2, Sexo: F, Idade: 41
+Voto: Candidato2, Sexo: F, Idade: 35
+Voto: Candidato2, Sexo: M, Idade: 50
+Voto: Candidato2, Sexo: F, Idade: 19
+Voto: Candidato2, Sexo: M, Idade: 41
+Voto: Candidato2, Sexo: F, Idade: 29
+Voto: Candidato2, Sexo: M, Idade: 72
+Total de Votos: 29 | Candidato1: 15 | Candidato2: 14 | Brancos: 0 | Nulos: 0
+Percentuais validos: Candidato1 51.72% | Candidato2 48.28%

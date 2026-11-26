@@ -1,0 +1,12 @@
+Candidato1 M 40
+Candidato2 F 50
+N F 27
+Candidato1 M 29
+Candidato1 M 18
+B F 26
+Candidato2 F 60
+N F 50
+Candidato1 F 25
+B M 30
+Candidato2 M 30
+B M 30

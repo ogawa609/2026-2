@@ -1,0 +1,42 @@
+====== URNA ORIGINAL ===== 
+Voto: Candidato1, Sexo: M, Idade: 40
+Voto: Candidato2, Sexo: F, Idade: 50
+Voto: N, Sexo: F, Idade: 27
+Voto: Candidato1, Sexo: M, Idade: 29
+Voto: Candidato1, Sexo: M, Idade: 18
+Voto: B, Sexo: F, Idade: 26
+Voto: Candidato2, Sexo: F, Idade: 60
+Voto: N, Sexo: F, Idade: 50
+Voto: Candidato1, Sexo: F, Idade: 25
+Voto: B, Sexo: M, Idade: 30
+Voto: Candidato2, Sexo: M, Idade: 30
+Voto: B, Sexo: M, Idade: 30
+Total de Votos: 12 | Candidato1: 4 | Candidato2: 3 | Brancos: 3 | Nulos: 2
+Percentuais validos: Candidato1 57.14% | Candidato2 42.86%
+
+====== URNA REORGANIZADA ===== 
+Voto: Candidato1, Sexo: M, Idade: 40
+Voto: Candidato1, Sexo: M, Idade: 29
+Voto: Candidato1, Sexo: M, Idade: 18
+Voto: Candidato1, Sexo: F, Idade: 25
+Voto: Candidato2, Sexo: F, Idade: 50
+Voto: Candidato2, Sexo: F, Idade: 60
+Voto: Candidato2, Sexo: M, Idade: 30
+Voto: N, Sexo: F, Idade: 27
+Voto: B, Sexo: F, Idade: 26
+Voto: N, Sexo: F, Idade: 50
+Voto: B, Sexo: M, Idade: 30
+Voto: B, Sexo: M, Idade: 30
+Total de Votos: 12 | Candidato1: 4 | Candidato2: 3 | Brancos: 3 | Nulos: 2
+Percentuais validos: Candidato1 57.14% | Candidato2 42.86%
+
+====== URNA SEM BRANCOS E NULOS ===== 
+Voto: Candidato1, Sexo: M, Idade: 40
+Voto: Candidato1, Sexo: M, Idade: 29
+Voto: Candidato1, Sexo: M, Idade: 18
+Voto: Candidato1, Sexo: F, Idade: 25
+Voto: Candidato2, Sexo: F, Idade: 50
+Voto: Candidato2, Sexo: F, Idade: 60
+Voto: Candidato2, Sexo: M, Idade: 30
+Total de Votos: 7 | Candidato1: 4 | Candidato2: 3 | Brancos: 0 | Nulos: 0
+Percentuais validos: Candidato1 57.14% | Candidato2 42.86%
