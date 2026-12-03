@@ -4,13 +4,15 @@
 #include "palavra.h"
 
 
-typedef struct hash Hash;
+typedef struct hash tHash;
+tHash* CriaHash();
+void LiberaHash(tHash* tab);
+int HashFunc(tHash* tab, int chave);
+void InsereHash(tHash* tab, Palavra* p);
+Palavra* BuscaPalavraH(tHash* tab, char* palavra);
+void Imprime(tHash* tab);
+void redimensiona (tHash* tab);
 
-Hash Cria_Hash();
-void Insere( Hash* tab,Palavra* a);
-int Hash_func(Palavra* palavra);
-void Redimensiona(Hash* tab,)
-void LiberaHash(Hash* tab);
 
 
 

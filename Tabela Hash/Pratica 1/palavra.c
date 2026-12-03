@@ -4,13 +4,13 @@
 #include "palavra.h"
 
 
-struct palavra Palavra
+struct palavra 
 {
     char* palavra;
     int frequencia;
 
     Palavra* prox;
-}
+};
 
 Palavra* CriaPalavra(char* palavra)
 {
@@ -23,15 +23,20 @@ Palavra* CriaPalavra(char* palavra)
 }
 void LiberaPalavra(Palavra* p)
 {
-    while(1)
+    if(p != NULL)
     {
-        if(p == NULL)
-            break;
+        while(1)
+        {
+            if(p == NULL)
+                break;
 
-        Palavra* prox = p->prox;
-        free(p->palavra);
-        free(p);
-        p = prox;
+            Palavra* proximo = p->prox;
+            free(p->palavra);
+            free(p);
+
+            p = proximo;
+            
+        }
     }
 }
 
@@ -70,4 +75,41 @@ void EncadeiaPalavra(Palavra* ini, Palavra* nova)
         prox = prox->prox;
         
     }
-}Palavra* prox = ini->prox;
+}
+
+Palavra* BuscaPalavra(Palavra* p, char* chave)
+{
+    while(1)
+    {
+        if(p != NULL)
+        {
+            if(strcmp(p->palavra,chave)==0)
+                return p;
+            
+            p = p->prox;
+        }
+
+        else
+            break;
+    }
+
+    return NULL;
+}
+
+int SomaCaract(Palavra* p)
+{
+    int i = 0;
+    int total = 0;
+
+    while(1)
+    {
+        if(p->palavra[i] != '/0')
+        {
+
+            total += p->palavra[i];
+            i++;
+        }
+        else
+            break;
+    }
+}

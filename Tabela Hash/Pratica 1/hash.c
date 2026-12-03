@@ -3,39 +3,97 @@
 #include <string.h>
 #include "hash.h"
 
-struct hash Hash
+struct hash
 {
-    int dimensao;
-    int qntElementos;
-    Palavra** palavras;
-}
+    int tamanho;
+    int numeroElementos;
 
-Hash Cria_Hash()
+    Palavra** palavras;
+};
+
+tHash* CriaHash()
 {
-    Hash* tab = malloc(sizeof(Hash));
-    tab->qntElementos = 0;
-    tab->dimensao = 7;
-    tab->palavras = calloc(tab->dimensao,sizeof(Palavra*));
+    tHash* tab = malloc(sizeof(tHash));
+    tab->numeroElementos = 0;
+    tab->tamanho = 7;
+    tab->palavras = calloc(tab->tamanho,sizeof(Palavra*));
 
     return tab;
 }
 
-void Insere( Hash* tab,Palavra* a);
-int Hash_func(Palavra* palavra)
+
+void LiberaHash(tHash* tab)
 {
-    char* p = GetPalavra(palavra);
-    int tam = strlen(p);
-    int total = 0;
-    for(int i=0;i<tam;i++)
+    for(int i=0;i<tab->numeroElementos;i++)
     {
-        total += palavra[i];
+        if(tab->palavras[i] != NULL)
+        {
+            LiberaPalavra(tab->palavras[i]);
+        }
     }
 
-    return total % palavra->dimensao;
+    free(tab->palavras);
+    free(tab);
+}
+int HashFunc(tHash* tab, int chave)
+{
+    return chave % tab->tamanho;
+}
+void InsereHash(tHash* tab, Palavra* p)
+{
+    Palavra* t = BuscaPalavraH(tab,p);
+    if(t == NULL)
+    {
+
+        if(tab->numeroElementos > 0.75* tab->tamanho)
+            redimensiona(tab);
+            
+        int i = HashFunc(tab,SomaCaract(p));
+
+        if(tab->palavras[i] == NULL)
+            tab->palavras[i] = p;
+        else
+            EncadeiaPalavra(tab->palavras[i],p);
+    
+    }
+    else
+    {
+        IncrementaPalavra(t);
+        LiberaPalavra(p);
+    }
+        
 }
 
-void Redimensiona(Hash* tab)
+Palavra* BuscaPalavraH(tHash* tab, char* palavra)
 {
-    
+    Palavra* buscada = NULL;
+    for(int i=0;i<tab->numeroElementos;i++)
+    {
+        buscada = BuscaPalavra(tab->palavras[i],palavra);
+
+        if(buscada != NULL)
+            return buscada;
+    }
+
+    return buscada;
 }
-void LiberaHash(Hash* tab);
+
+void redimensiona (tHash* tab)
+{ 
+    int max_ant = tab -> tamanho;
+    Palavra** ant = tab ->palavras;
+    tab ->numeroElementos = 0;
+    tab -> tamanho *= 1.947; 
+    tab ->palavras =  malloc(tab -> tamanho*sizeof (Palavra*));
+    for (int i=0; i<tab ->tamanho; ++i)
+        tab ->palavras[i] = NULL;
+
+    for (int i=0; i< max_ant; ++i)
+    {
+        if (ant[i]) 
+        {
+            InsereHash(tab ,ant[i]);
+        }
+    }
+    free(ant);
+}
