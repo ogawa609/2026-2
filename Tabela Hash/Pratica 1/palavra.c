@@ -96,20 +96,61 @@ Palavra* BuscaPalavra(Palavra* p, char* chave)
     return NULL;
 }
 
-int SomaCaract(Palavra* p)
+int SomaCaract(char* p)
 {
     int i = 0;
     int total = 0;
 
     while(1)
     {
-        if(p->palavra[i] != '/0')
+        if(p[i] != '\0')
         {
 
-            total += p->palavra[i];
+            total += p[i];
             i++;
         }
         else
             break;
     }
+}
+
+int ContaLista(Palavra* p)
+{
+    int total = 0;
+
+    if(p != NULL)
+    {
+        while(1)
+        {
+            if(p==NULL)
+                break;
+            
+            total++;
+
+            p = p->prox;
+        }
+    }
+
+    return total;
+}
+
+Palavra* GetLista(Palavra* p)
+{
+    return p->prox;
+}
+
+int compara(const void *p1, const void *p2)
+{
+    Palavra* a1 = *(Palavra**)p1;
+    Palavra* a2 = *(Palavra**)p2;
+
+    int r = strcmp(a1->palavra,a2->palavra);
+
+    if(r>0)
+        return 1;
+    else if(r<0)
+        return -1;
+    
+    return 0;
+
 }

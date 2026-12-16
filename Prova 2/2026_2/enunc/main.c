@@ -6,7 +6,7 @@
 
 int main()
 {
-    FILE* f= fopen("entrada1.txt","r");
+    FILE* f= fopen("entrada2.txt","r");
     Lista* urna = CriaLista();
 
     char voto[51];

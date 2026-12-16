@@ -1,0 +1,42 @@
+===============================
+Imprime a árvore, com a notação <raiz esq dir> e <> caso vazia:
+<Gabriel<Douglas<Casemiro<Bruno<><>><>><>><Ibanez<><Vinijr<Marquinhos<Lucas<Igor<><>><>><Raphinha<><>>><>>>>
+===============================
+Imprime desempenho dos Jogadores (ordem alfabética):
+Jogador: Bruno
+  Tempo total de bola: 10
+  Total acoes: 5 [passe:1,chute:0,drible:2,conducao:1,recuperacao:1]
+Jogador: Casemiro
+  Tempo total de bola: 332
+  Total acoes: 4 [passe:0,chute:0,drible:0,conducao:2,recuperacao:2]
+Jogador: Douglas
+  Tempo total de bola: 51
+  Total acoes: 6 [passe:2,chute:0,drible:1,conducao:2,recuperacao:1]
+Jogador: Gabriel
+  Tempo total de bola: 80
+  Total acoes: 10 [passe:4,chute:1,drible:1,conducao:2,recuperacao:2]
+Jogador: Ibanez
+  Tempo total de bola: 12
+  Total acoes: 5 [passe:2,chute:0,drible:1,conducao:1,recuperacao:1]
+Jogador: Igor
+  Tempo total de bola: 27
+  Total acoes: 4 [passe:2,chute:0,drible:0,conducao:1,recuperacao:1]
+Jogador: Lucas
+  Tempo total de bola: 10
+  Total acoes: 5 [passe:3,chute:1,drible:0,conducao:0,recuperacao:1]
+Jogador: Marquinhos
+  Tempo total de bola: 45
+  Total acoes: 6 [passe:3,chute:0,drible:0,conducao:2,recuperacao:1]
+Jogador: Raphinha
+  Tempo total de bola: 10
+  Total acoes: 5 [passe:1,chute:2,drible:0,conducao:1,recuperacao:1]
+Jogador: Vinijr
+  Tempo total de bola: 54
+  Total acoes: 12 [passe:3,chute:1,drible:2,conducao:4,recuperacao:2]
+
+===============================
+Imprime Dados Gerais
+===============================
+Tempo de bola do Brasil: 631
+Jogador com maior tempo de bola: Douglas; Tempo: 332
+Jogador com maior número de ações: Gabriel; Ações: 12

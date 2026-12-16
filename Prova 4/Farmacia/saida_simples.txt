@@ -1,0 +1,10 @@
+[ENTRADA] Codigo: R001 | Nome: Dipirona | Quantidade: 10 | Preco: 8.50
+[ENTRADA] Codigo: R002 | Nome: Paracetamol | Quantidade: 5 | Preco: 12.90
+[CONSULTA] Codigo: R001 | Nome: Dipirona | Estoque: 10 | Valor: 8.50
+[VENDA] Codigo: R001 | Quantidade: 3 | Status: realizada
+[REPOSICAO] Limite: 7 | Quantidade reposta: 10
+[REPOSTO] Codigo: R001 | Nome: Dipirona | Estoque: 17 | Valor: 8.50
+[REPOSTO] Codigo: R002 | Nome: Paracetamol | Estoque: 15 | Valor: 12.90
+[REPOSICAO] Remedios repostos: 2
+[CONSULTA] Codigo: R001 | Nome: Dipirona | Estoque: 17 | Valor: 8.50
+[CONSULTA] Codigo: R002 | Nome: Paracetamol | Estoque: 15 | Valor: 12.90

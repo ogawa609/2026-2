@@ -11,7 +11,10 @@ char* GetPalavra(Palavra* p);
 void ImprimirPalavra(Palavra* p);
 void EncadeiaPalavra(Palavra* ini, Palavra* nova);
 Palavra* BuscaPalavra(Palavra* p, char* chave);
-int SomaCaract(Palavra* p);
+int SomaCaract(char* p);
+int ContaLista(Palavra* p);
+Palavra* GetLista(Palavra* p);
+int compara(const void *p1, const void *p2);
 
 
 

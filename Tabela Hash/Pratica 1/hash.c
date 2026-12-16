@@ -24,7 +24,7 @@ tHash* CriaHash()
 
 void LiberaHash(tHash* tab)
 {
-    for(int i=0;i<tab->numeroElementos;i++)
+    for(int i=0;i<tab->tamanho;i++)
     {
         if(tab->palavras[i] != NULL)
         {
@@ -39,11 +39,13 @@ int HashFunc(tHash* tab, int chave)
 {
     return chave % tab->tamanho;
 }
-void InsereHash(tHash* tab, Palavra* p)
+void InsereHash(tHash* tab, char* p)
 {
     Palavra* t = BuscaPalavraH(tab,p);
     if(t == NULL)
     {
+
+        Palavra* nova = CriaPalavra(p);
 
         if(tab->numeroElementos > 0.75* tab->tamanho)
             redimensiona(tab);
@@ -51,15 +53,18 @@ void InsereHash(tHash* tab, Palavra* p)
         int i = HashFunc(tab,SomaCaract(p));
 
         if(tab->palavras[i] == NULL)
-            tab->palavras[i] = p;
+        {
+            tab->palavras[i] = nova;
+        }
+            
         else
-            EncadeiaPalavra(tab->palavras[i],p);
-    
+            EncadeiaPalavra(tab->palavras[i],nova);
+        tab->numeroElementos++;
     }
     else
     {
         IncrementaPalavra(t);
-        LiberaPalavra(p);
+        
     }
         
 }
@@ -67,14 +72,12 @@ void InsereHash(tHash* tab, Palavra* p)
 Palavra* BuscaPalavraH(tHash* tab, char* palavra)
 {
     Palavra* buscada = NULL;
-    for(int i=0;i<tab->numeroElementos;i++)
-    {
+   
+
+    int key = SomaCaract(palavra);
+    int i = HashFunc(tab,key);
+
         buscada = BuscaPalavra(tab->palavras[i],palavra);
-
-        if(buscada != NULL)
-            return buscada;
-    }
-
     return buscada;
 }
 
@@ -85,15 +88,73 @@ void redimensiona (tHash* tab)
     tab ->numeroElementos = 0;
     tab -> tamanho *= 1.947; 
     tab ->palavras =  malloc(tab -> tamanho*sizeof (Palavra*));
-    for (int i=0; i<tab ->tamanho; ++i)
+
+    for (int i=0; i<tab ->tamanho; i++)
         tab ->palavras[i] = NULL;
 
     for (int i=0; i< max_ant; ++i)
     {
         if (ant[i]) 
         {
-            InsereHash(tab ,ant[i]);
+            InsereHash(tab ,GetPalavra(ant[i]));
         }
     }
     free(ant);
+}
+
+int ContaHash(tHash* tab)
+{
+    int total = 0;
+
+    for(int i=0;i<tab->numeroElementos;i++)
+        total += ContaLista(tab->palavras[i]);
+
+    return total;
+}
+
+Palavra** Trasferir(tHash* tab)
+{
+    int tam = ContaHash(tab);
+    Palavra** vet = calloc(tam,sizeof(Palavra*));
+    int indice = 0;
+    for(int i=0;i<tab->tamanho;i++)
+    {
+        if(indice==tam)
+            break;
+
+        if(tab->palavras[i]==NULL)
+            continue;
+        else
+        {
+            vet[indice] = tab->palavras[i];
+            indice ++;
+
+            Palavra* prox = GetLista(tab->palavras[i]);
+            while(1)
+            {
+                if(prox == NULL)
+                    break;
+                
+                vet[indice] = prox;
+                indice++;
+
+                prox = GetLista(prox);
+            }
+        }
+    }
+    
+    return vet;
+}
+
+void Imprime(tHash* tab)
+{
+    Palavra** vet = Trasferir(tab);
+    qsort(vet,tab->numeroElementos,sizeof(Palavra*),compara);
+
+    for(int i=0;i<tab->numeroElementos;i++)
+    {
+        ImprimirPalavra(vet[i]);
+    }
+
+    free(vet);
 }

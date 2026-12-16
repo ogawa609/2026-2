@@ -1,0 +1,30 @@
+[ENTRADA] Codigo: R001 | Nome: Dipirona | Quantidade: 30 | Preco: 8.50
+[ENTRADA] Codigo: R002 | Nome: Paracetamol | Quantidade: 18 | Preco: 12.90
+[ENTRADA] Codigo: R003 | Nome: Ibuprofeno | Quantidade: 8 | Preco: 19.75
+[ENTRADA] Codigo: R004 | Nome: Amoxicilina | Quantidade: 12 | Preco: 35.40
+[ENTRADA] Codigo: R005 | Nome: Loratadina | Quantidade: 6 | Preco: 16.20
+[ENTRADA] Codigo: R006 | Nome: Omeprazol | Quantidade: 20 | Preco: 22.10
+[ENTRADA] Codigo: R007 | Nome: Losartana | Quantidade: 4 | Preco: 14.80
+[ENTRADA] Codigo: R008 | Nome: Metformina | Quantidade: 25 | Preco: 11.30
+[CONSULTA] Codigo: R003 | Nome: Ibuprofeno | Estoque: 8 | Valor: 19.75
+[CONSULTA] Codigo: R009 | Status: remedio nao encontrado
+[VENDA] Codigo: R001 | Quantidade: 5 | Status: realizada
+[VENDA] Codigo: R003 | Quantidade: 10 | Status: nao realizada
+[VENDA] Codigo: R007 | Quantidade: 2 | Status: realizada
+[REPOSICAO] Limite: 10 | Quantidade reposta: 15
+[REPOSTO] Codigo: R003 | Nome: Ibuprofeno | Estoque: 23 | Valor: 19.75
+[REPOSTO] Codigo: R005 | Nome: Loratadina | Estoque: 21 | Valor: 16.20
+[REPOSTO] Codigo: R007 | Nome: Losartana | Estoque: 17 | Valor: 14.80
+[REPOSICAO] Remedios repostos: 3
+[CONSULTA] Codigo: R003 | Nome: Ibuprofeno | Estoque: 23 | Valor: 19.75
+[CONSULTA] Codigo: R007 | Nome: Losartana | Estoque: 17 | Valor: 14.80
+[ENTRADA] Codigo: R003 | Nome: Ibuprofeno | Quantidade: 5 | Preco: 18.90
+[VENDA] Codigo: R004 | Quantidade: 4 | Status: realizada
+[VENDA] Codigo: R008 | Quantidade: 20 | Status: realizada
+[REPOSICAO] Limite: 12 | Quantidade reposta: 8
+[REPOSTO] Codigo: R008 | Nome: Metformina | Estoque: 13 | Valor: 11.30
+[REPOSTO] Codigo: R004 | Nome: Amoxicilina | Estoque: 16 | Valor: 35.40
+[REPOSICAO] Remedios repostos: 2
+[CONSULTA] Codigo: R004 | Nome: Amoxicilina | Estoque: 16 | Valor: 35.40
+[CONSULTA] Codigo: R008 | Nome: Metformina | Estoque: 13 | Valor: 11.30
+[CONSULTA] Codigo: R003 | Nome: Ibuprofeno | Estoque: 28 | Valor: 18.90
